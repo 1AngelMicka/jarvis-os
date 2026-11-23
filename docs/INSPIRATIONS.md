@@ -13,7 +13,8 @@ JARVIS 2 s'inspire de plusieurs projets d'assistants personnels. **Aucun n'est i
 | microsoft/JARVIS (HuggingGPT) | MIT | code, avec copyright |
 | TopMyster/jarvis | MIT | code, avec copyright |
 | b1-loop | MIT | code, avec copyright |
-| sosoj92/jarvis | MIT | code, avec copyright (ex. filtre d'hallucinations) |
+| sosoj92/jarvis-assistant-vocal | MIT | code, avec copyright (ex. filtre d'hallucinations, gestes) |
+| FatihMakes (Mark LV et suivants) | code payant, non publié | **idées seulement** (gestes devant la webcam) |
 | DonJyde/jarvis | MIT | code, avec copyright |
 | livekit-rtc (AudioProcessingModule) | Apache-2.0 | dépendance possible |
 | Dodaios | Apache-2.0 | code ; **nom et logo interdits** |
@@ -34,6 +35,7 @@ Toute ligne de code reprise d'un projet permissif est signalée dans `NOTICE` (e
 - Porcupine (clé payante) ;
 - InsightFace (modèles non commerciaux) ;
 - wyoming-satellite (archivé).
+- shazamio et l'API Shazam non officielle (même raison qu'Edge TTS).
 
 ## Les meilleures idées et où elles vont
 
@@ -72,6 +74,13 @@ Le détail de chaque point est dans [PLAN.md](PLAN.md) : phase 13 (lots), phase 
 | Hue, OBS, Home Assistant (Wyoming, MCP de HA, satellites), mode sans écran | — | Phase 14 · D |
 | Home Assistant piloté par son serveur MCP, satellites Wyoming (éveil sur l'appareil, minuteurs, plafond de volume), profils par voix | Home Assistant, protocole Wyoming (idées, protocoles publics réimplémentés ; ni la bibliothèque `wyoming` ni wyoming-satellite) | Phase 14 · D 18 |
 | Préréglages à l'installation (chat, code, recherche, matin) | OpenJarvis | Lot L |
+| Gestes à la webcam : processus séparé seul à voir l'image, noms de gestes seulement, machine à états, jamais 🔴 | sosoj92, FatihMakes (idée) | Phase 14 · E |
+| Fenêtre flottante sans focus, exclue des captures, affichée seulement quand la réponse se consulte | sosoj92 | Phase 14 · E |
+| Réel ou vidéo partagé → téléchargé, transcrit en local, résumé, rangé avec sa source | sosoj92 (hub de contenu) | Phase 14 · E |
+| Reconnaissance musicale à la demande (son du PC ou micro) | sosoj92 (idée, avec AcoustID à la place de Shazam) | Phase 14 · E |
+| Journal du matin A4 imprimable, sans texte inventé pour une source absente | sosoj92 (Signal Matin) | Phase 14 · E |
+| Présence par le téléphone, ambiances nommées | sosoj92 | Phase 14 · E |
+| Premier son en moins de 1,5 s, jamais de silence | sosoj92 | Phase 14 · E |
 
 ## À éviter
 

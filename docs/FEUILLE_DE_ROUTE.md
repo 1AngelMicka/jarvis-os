@@ -80,6 +80,13 @@ Idées reprises d'autres assistants personnels, réimplémentées (sources et li
 | D17. Connecteurs Philips Hue et OBS | fait |
 | D18. Home Assistant (Wyoming, MCP, satellites, profils par voix) | à venir |
 | D19. Mode serveur sans écran | fait |
+| E20. Gestes à la webcam (processus séparé, 🟢 seulement) | à venir |
+| E21. Fenêtre flottante des réponses | à venir |
+| E22. Partager un réel ou une vidéo vers JARVIS (transcrit, résumé, rangé) | à venir |
+| E23. « C'est quoi cette musique ? » (AcoustID, à mesurer d'abord) | à venir |
+| E24. Journal du matin imprimable | à venir |
+| E25. Présence et ambiances nommées | à venir |
+| E26. Premier son en moins de 1,5 s | à venir |
 
 ## À venir : le dépôt
 
