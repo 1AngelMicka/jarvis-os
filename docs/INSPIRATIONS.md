@@ -14,7 +14,7 @@ JARVIS 2 s'inspire de plusieurs projets d'assistants personnels. **Aucun n'est i
 | TopMyster/jarvis | MIT | code, avec copyright |
 | b1-loop | MIT | code, avec copyright |
 | sosoj92/jarvis-assistant-vocal | MIT | code, avec copyright (ex. filtre d'hallucinations, gestes) |
-| FatihMakes (Mark LV et suivants) | code payant, non publié | **idées seulement** (gestes devant la webcam) |
+| FatihMakes (Mark LVII) | CC BY-NC 4.0 (anciens Mark : sans licence ; Mark 58-59 : payants) | **idées seulement** |
 | DonJyde/jarvis | MIT | code, avec copyright |
 | livekit-rtc (AudioProcessingModule) | Apache-2.0 | dépendance possible |
 | Dodaios | Apache-2.0 | code ; **nom et logo interdits** |
@@ -81,6 +81,12 @@ Le détail de chaque point est dans [PLAN.md](PLAN.md) : phase 13 (lots), phase 
 | Journal du matin A4 imprimable, sans texte inventé pour une source absente | sosoj92 (Signal Matin) | Phase 14 · E |
 | Présence par le téléphone, ambiances nommées | sosoj92 | Phase 14 · E |
 | Premier son en moins de 1,5 s, jamais de silence | sosoj92 | Phase 14 · E |
+| Citations vérifiées dans la page enregistrée, cloisonnement web / mémoire, adresses privées refusées | FatihMakes Mark LVII (idée) | Phase 14 · F |
+| Tâches de fond reprises après une panne, budget, quota = pause, pilotage à la voix ; agents en Markdown | FatihMakes Mark LVII (idée) | Phase 14 · F |
+| Recettes (heures calmes, retards gérés), rappels confiés au système, petit point après un calme | FatihMakes Mark LVII (idée) | Phase 14 · F |
+| Connaissance de soi recalculée (capacités et limites), langue suivie, sa propre voix écartée, micro testé | FatihMakes Mark LVII (idée) | Phase 14 · F |
+| Applications ramenées au premier plan ou fermées poliment, échelle de modèles mesurée | FatihMakes Mark LVII (idée) | Phase 14 · F |
+| Recherche par intention, fichiers joints, texte copié, vidéo dans le HUD, orbe qui suit la voix | FatihMakes Mark LVII (idée) | Phase 14 · F |
 
 ## À éviter
 

@@ -87,6 +87,21 @@ Idées reprises d'autres assistants personnels, réimplémentées (sources et li
 | E24. Journal du matin imprimable | à venir |
 | E25. Présence et ambiances nommées | à venir |
 | E26. Premier son en moins de 1,5 s | à venir |
+| F27. Recherche aux citations vérifiées par le code | à venir |
+| F28. Cloisonnement web / mémoire des agents, adresses privées refusées | à venir |
+| F29. Tâches de fond qui survivent aux pannes, pilotées à la voix | à venir |
+| F30. Agents décrits par un fichier Markdown | à venir |
+| F31. Recettes plus fines, heures calmes, retards gérés | à venir |
+| F32. Rappels confiés au système | à venir |
+| F33. Petit point après un calme, veille de sujets | à venir |
+| F34. Recherche web par intention (actualités, prix, comparaison…) | à venir |
+| F35. Fichiers joints (PDF, code, documents) | à venir |
+| F36. Actions sur le texte copié | à venir |
+| F37. JARVIS connaît ses capacités et ses limites réelles | à venir |
+| F38. Voix : langue suivie, sa propre voix écartée, micro testé | à venir |
+| F39. Applications ramenées au premier plan, fermées poliment | à venir |
+| F40. Échelle de modèles mesurée | à venir |
+| F41. Orbe qui suit la voix, roue de teintes, vidéo dans le HUD, webcam | à venir |
 
 ## À venir : le dépôt
 
